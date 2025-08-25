@@ -1,0 +1,332 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+.main-section{
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.7)),
+                url('./img/back.jpg');
+    height: 600px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 600px;
+    padding-top: 20px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* NAVBAR SECTION */
+
+.main-heading1{
+    padding-top: 20px;
+    padding-left: 100px;
+    color: red;
+    font-size: 34px;
+    display: inline;
+}
+.main-select{
+    background-color: black;
+    color: white;
+    height: 30px;
+    width: 100px;
+    /* letter-spacing: 1px; */
+    border-radius: 5px;
+    font-weight: bold;
+    
+}
+.main-btn{
+    background-color: red;
+    color: white;
+    margin-right: 100px;
+    height: 30px;
+    width: 80px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* DATA SECTION  */
+
+.heading-section{
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+}
+.sec-heading1{
+    padding-top: 150px;
+    font-size: 48px;
+    font-weight: 600;
+}
+.sec-heading2{
+    font-size: 48px;
+    font-weight: 600;   
+}
+.sec-prg1{
+    font-size: 22px;
+    font-weight: 100;
+    padding-top: 10px;
+    
+}
+.sec-prg2{
+    padding-top: 20px;
+   
+}
+.sec-input1{
+    background-color: transparent;
+    height: 40px;
+    width: 300px;
+    border-radius: 5px;
+    margin-top: 20px;
+    padding-left: 20px;
+}
+.sec-btn1{
+    background-color: red;
+    height: 45px;
+    width: 200px;
+    border-radius: 5px;
+    font-size: 18px;
+    /* font-weight: 500; */
+    font-weight: bold;
+    /* font-weight: bolder; */
+    color: white;
+    cursor: pointer;
+}
+
+/* LINE SECTION */
+
+.line-section{
+    /* height: 1300px; */
+    /* width: 100%; */
+    background-color: black;
+    color: white;
+}
+.line{
+    height: 4px;
+    background: linear-gradient(to right, transparent,#fa020f, transparent);
+    /* margin: 50px 0 20px 0; */
+    box-shadow: 0 1px 0 2px rgb(9, 9, 95);
+}
+.line-heading1{
+    padding-left: 100px;
+    font-size: 32px;
+    padding-top: 20px;
+}
+.line-box{
+    display: flex;
+    margin-left: 150px;
+    column-gap: 20px;
+}
+.box{
+    height: 300px;
+    width: 200px;
+    border-radius: 10px;
+    margin-top: 20px;
+    transition: transform 1.2s ease;
+    cursor: pointer;
+}
+.box:hover{
+    transform: scale(1.1);
+}
+.box1{
+    background-image: url('/img/wednesday.jfif');
+    background-size: 200px 300px;
+}
+.box2{
+    background-image: url('/img/mandala.jpg');
+    background-size: 200px 300px;
+}
+.box3{
+    background-image: url('/img/raid2.jfif');
+    background-size: 200px 300px;
+}
+.box4{
+    background-image: url('/img/sare jahan.jfif');
+    background-size: 200px 300px;
+}
+.box5{
+    background-image: url('/img/sqid.jfif');
+    background-size: 200px 300px;
+}
+.box6{
+    background-image: url('/img/kapil.jfif');
+    background-size: 200px 300px;
+}
+.line-heading2{
+    padding : 50px 100px;
+     padding-left: 100px;
+    font-size: 32px;
+}
+.fa-desktop{
+    color: red;
+}
+.line-box2{
+    display: flex;
+    column-gap: 15px;
+}
+.lbox{
+    height: 250px;
+    width: 300px;
+    padding: 20px 10px;
+    border-radius: 15px;
+    background: linear-gradient(to top left, rgb(73, 38, 44), rgb(2, 2, 47) 70%);   
+}
+.lbox1{
+    margin-left: 150px;
+}
+.lbox-heading1{
+ color: white;
+ letter-spacing: 1px;
+ font-size: 24px;
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.lbox-prg1{
+    padding-top: 20px;
+    font-size: 18px;
+    color: grey;
+}
+
+/* Question-answer */
+
+.accordion-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.questions-heading1{
+    padding-left: 100px;
+    font-size: 32px;
+    padding-top: 50px;
+}
+
+/* .question1:hover{
+    background-color: grey;
+} */
+.que1-heading1{
+    padding-top: 10px;
+    padding-left: 10px;    
+}
+.que1-heading1{
+   position: relative;
+   display: block;
+}
+
+
+.question1 {
+    margin-left: 50px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+    width: 82%;
+    cursor: pointer;
+    transition-property: height;
+   transition-duration: 2s;
+   transition-timing-function: linear;
+   transition-delay: 1s;
+}
+.heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.que1-prg1 {
+    display: none;
+    background-color: grey;
+    padding: 10px;
+    border: 1px solid #ccc;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+
+.container1:hover .que1-prg1 {
+    display: block;
+    background-color: rgb(22, 3, 3);
+    opacity: 1;
+    transition: all 2s ease;
+}
+
+
+.que1-heading2{
+    padding-right: 10px;
+    font-size: 38px;
+    /* padding-bottom: 10px; */
+    
+   
+}
+
+/* FOOTER SECTION */
+
+.main-footer{
+    background-color: black;
+    /* height: 600px; */
+    /* width: 100%; */
+}
+.contc-ftr{
+    text-align: center;
+    padding-top: 60px;
+}
+.ftr-prg1{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+.about-ftr{
+    padding-left: 100px;
+    padding-top: 50px;
+}
+.ftr-prg2{
+    color: grey;
+    font-size: 18px;
+    font-weight: 100;
+}
+.ftr-span1{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.ftr-link{
+    width: 95%;
+    padding: 50px 100px;
+    color: grey;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.link-ftr{
+    color: grey;
+    font-size: 18px;
+}
+.ftr-select{
+    margin: 20px 100px;
+    background-color: black;
+    border-color: aliceblue;
+    color: white;
+    height: 30px;
+    width: 100px;
+    letter-spacing: 1px;
+    border-radius: 5px;
+
+}
+.ftr-prg3{
+    padding-left: 100px;
+    color: grey;
+    font-size: 18px;
+}
+.ftr-prg4{
+    padding: 20px 100px;
+    font-size: 18px;
+    color: rgb(101, 100, 100);
+}
+.ftr-link2{
+    color: rgb(68, 68, 244);
+}
+
+/* @media (condition) {
+  selector {
+    property: value;
+  }
+} */
